@@ -9,23 +9,22 @@ publishes the result to GitHub Pages.
 
 ## Writing pages
 
-| To add…       | …do this                                                                                                                                                          |
-| ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A page        | Create `docs/name.md` and start it with `# Title`. The title is what the side bar shows.                                                                          |
-| A section     | Put its pages in a folder, e.g. `docs/level-1/`. The folder name becomes the section title.                                                                        |
-| A picture     | Put the file in `docs/images/` and write `![Alt text](images/file.png)`. The path is relative to the page, so a page inside a folder writes `../images/file.png`.   |
-| A link to a page | `[Title](other-page.md)`, also relative to the current page.                                                                                                    |
+| To add…          | …do this                                                                                                                                                          |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A page           | Create `docs/name.md`, start it with `# Title`, and add the file to `nav:` in `mkdocs.yml`. The title is what the side bar shows, and `nav:` sets the order.      |
+| A section        | In `nav:`, write a title and indent the pages that belong to it (see below).                                                                                      |
+| A picture        | Put the file in `docs/images/` and write `![Alt text](images/file.png)`. The path is relative to the page, so a page inside a folder writes `../images/file.png`. |
+| A link to a page | `[Title](other-page.md)`, also relative to the current page.                                                                                                      |
 
-Loose pages come before folders, and both are sorted alphabetically. To order
-them by hand or rename an entry, add a `nav:` section to `mkdocs.yml` and list
-every page there, because pages left out of it are left out of the side bar:
+The side bar shows the pages in the order of `nav:`. A page that is missing
+from it fails the build instead of quietly dropping out of the side bar.
 
 ```yaml
 nav:
   - Home: index.md
-  - Level 1:
+  - Level 1:            # a section: its pages are indented under a title
     - Intro: level-1/intro.md
-  - About: about.md
+  - About: about.md     # a title written here replaces the page's own
 ```
 
 The home page lists every page automatically. Keep the `<!-- contents -->` line
@@ -48,8 +47,9 @@ Then open <http://127.0.0.1:8000/riichi-levels/>. The preview rebuilds on every 
 2. In the repository, open *Settings → Pages* and set *Source* to **GitHub Actions**.
 
 Every push from then on runs the workflow in `.github/workflows/pages.yml`. It
-refuses to publish a page with a broken link or a missing picture: open the failed
-run under *Actions*, and the log names the file and the broken target.
+refuses to publish when a page has a broken link or a missing picture, or when a
+page is missing from `nav:`: open the failed run under *Actions*, and the log
+names the file and what is wrong with it.
 
 ## About the theme
 

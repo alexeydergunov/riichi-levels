@@ -3,9 +3,19 @@
 site_name: Riichi Levels
 site_url: https://alexeydergunov.github.io/riichi-levels/
 
-# The side bar lists every page in docs/ alphabetically, and folders become
-# sections. To order pages by hand, add a `nav:` section instead:
-# https://www.mkdocs.org/user-guide/configuration/#nav
+# The side bar shows the pages in this order, titled from the pages themselves.
+# A page that is not listed here is left out of the side bar, so add every new
+# page to this list as well.
+nav:
+  - index.md
+  - where-to-play.md
+  - about.md
+
+# Fails the strict build when a page in docs/ is missing from nav.
+validation:
+  nav:
+    omitted_files: warn
+
 theme:
   name: material
   features:
