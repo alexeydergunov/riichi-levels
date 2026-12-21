@@ -40,6 +40,8 @@ The turn is a sequence of the following actions:
 - see if they have a winning hand, if they do, they may declare a win, and the round ends
 - if they don't (or they don't want to declare a win for some reason), discard one tile publicly (they may discard the tile they have just drawn, or any other tile from the hand)
 
+If only 14 tiles remain in the wall, and nobody has declared a win, the round ends with an exhaustive draw. So, the total number of draws is 70 (`13 * 4 + 70 + 14 == 136`).
+
 ## Winning hand
 
 A winning hand contains exactly four sets and one pair. Each tile must belong to exactly one group (set or pair). The kinds of the sets don't matter (there may be `S` sequences and `T` triplets, where `S + T == 4`).
