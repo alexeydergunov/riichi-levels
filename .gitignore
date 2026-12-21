@@ -1,0 +1,9 @@
+# Built site
+site/
+
+# Local Python environments and caches
+.venv/
+__pycache__/
+
+# PyCharm
+.idea/

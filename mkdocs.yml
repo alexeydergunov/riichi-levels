@@ -1,0 +1,52 @@
+# The path in site_url must match the repository name: GitHub Pages serves a
+# project site from a subdirectory, and MkDocs builds links relative to it.
+site_name: Riichi Levels
+site_url: https://alexeydergunov.github.io/riichi-levels/
+
+# The side bar lists every page in docs/ alphabetically, and folders become
+# sections. To order pages by hand, add a `nav:` section instead:
+# https://www.mkdocs.org/user-guide/configuration/#nav
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.action.edit
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to system preference
+
+# Link to the repository in the header and an edit button on every page.
+# edit_uri has to point at the branch that is published.
+repo_url: https://github.com/alexeydergunov/riichi-levels
+edit_uri: edit/master/docs/
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+
+# Fills the contents list on the home page.
+hooks:
+  - hooks/contents.py

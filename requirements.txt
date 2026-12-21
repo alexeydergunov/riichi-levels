@@ -1,0 +1,2 @@
+# Used by the GitHub Actions workflow and for local preview.
+mkdocs-material==9.8.3
