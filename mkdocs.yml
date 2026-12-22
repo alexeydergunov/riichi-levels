@@ -10,7 +10,7 @@ nav:
   - index.md
   - where-to-play.md
   - Level 1:
-    - level-01-hand.md
+    - level-01-basics.md
   - about.md
 
 # Fails the strict build when a page in docs/ is missing from nav.
