@@ -10,8 +10,8 @@ nav:
   - index.md
   - where-to-play.md
   - Level 1:
-    - level-01-basics.md
-    - level-02-riichi.md
+    - level-1a-basics.md
+    - level-1b-riichi.md
   - about.md
 
 # Fails the strict build when a page in docs/ is missing from nav.
