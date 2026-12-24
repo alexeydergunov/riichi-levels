@@ -12,6 +12,7 @@ nav:
   - Level 1:
     - level-1a-basics.md
     - level-1b-riichi.md
+    - level-1c-yakuhai-tanyao.md
   - about.md
 
 # Fails the strict build when a page in docs/ is missing from nav.
