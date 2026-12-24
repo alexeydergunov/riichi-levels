@@ -81,9 +81,11 @@ On the previous level we learned two yaku: riichi and menzentsumo. They are both
 - riichi by definition assumes that the player's hand is closed, so riichi declaration is impossible with the closed hand
 - menzentsumo is literally 'a tsumo with a closed hand', so winning by tsumo with an open hand doesn't give yaku menzentsumo - a player must find another yaku
 
-On this level, we'll learn two more yaku: yakuhai and tanyao.
+On this level, we'll learn two more yaku: yakuhai and tanyao - which are valid in the opened hand.
 
-## Yakuhai
+## Yaku
+
+### Yakuhai
 
 _Yakuhai_ is the yaku having the only requirement: to have the pon of seat wind / round wind / any dragon. If one of a player's sets is such a pon, they have a yakuhai.
 
@@ -102,7 +104,7 @@ Any of the sets may be opened or closed.
 
 So the strategy to complete a yakuhai hand is very simple: just call a pon once you have a pair of yakuhai tiles (or get all three in a closed part!) - and you can call chi and pon any number of times to reach tenpai, and then win.
 
-## Tanyao
+### Tanyao
 
 Another popular yaku is _tanyao_, or _all simples_.
 
@@ -121,7 +123,7 @@ _Atozuke_ is a tenpai without certain yaku: the wait can contain both tiles givi
 Examples:
 
 - `23m555678p33s` + meld `444s` - has wait `14m`, but `1m` doesn't give any yaku, while `4m` gives tanyao
-- `RRm555678p33s` + meld `444s` - has wait `R` + `3s`, but `3s` doesn't give any yaku, while `R` gives yakuhai
+- `555678p33sRR` + meld `444s` - has wait `R` + `3s`, but `3s` doesn't give any yaku, while `R` gives yakuhai
 
 Let's consider the first example (the behaviour in the second example is equivalent). First of all, the player is never allowed to win on `1m`, be it tsumo or ron, because they don't have yaku with `1m`. The winning tile must be `4m`.
 
