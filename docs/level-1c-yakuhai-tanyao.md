@@ -67,7 +67,11 @@ _Chi shift_, or _kuikae_, is a rule that prohibits certain discards **right afte
 
 Such calls usually make no sense since they don't change the hand structure.
 
-## Advantages and disadvantages of calling
+### Furiten after calling
+
+The tile taken to a meld is still a part of the discarder's discard. That's why the called tile is rotated - to see who was is taken from.
+
+### Advantages and disadvantages of calling
 
 Calling makes your hand to progress faster: instead of drawing random tile from the wall, you get the tile you really need.
 
