@@ -6,11 +6,11 @@ Mahjong is played with _tiles_. Tiles are like playing cards, but physically the
 
 In riichi mahjong, there are 136 tiles in total. In other mahjong variants, there may be additional tiles or some tiles may be excluded, but the basic concept is the same for all of them. In this guide, we will focus on riichi mahjong only, and where we say mahjong, we will mean riichi mahjong from now on.
 
-There are three _suits_, 9 kinds of tiles in each suit:
+There are three _suits_, 9 kinds of tiles in each suit (numbers from 1 to 9):
 
-- man (!123456789m)
-- pin (!123456789p)
-- sou (!123456789s)
+- man (!123456789m - Japanese characters for 1...9)
+- pin (!123456789p - 1...9 dots)
+- sou (!123456789s - 1 is a bird, and the rest are 2...9 bamboo sticks)
 
 And 7 kinds of tiles that don't belong to any suit (honor tiles, or just _honors_):
 
