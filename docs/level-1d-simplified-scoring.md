@@ -43,7 +43,7 @@ The last 14 tiles (that are not drawn) form the _dead wall_. One of the tiles in
 
 Additionally, there may be three red fives in the game: one in each suit (they are denoted !0m, !0p, !0s instead of !5m, !5p, !5s). If the game goes with red fives, each red five is also a dora. If the indicator is a four, a red five is a double dora: one because of the indicator, and one because of being red.
 
-Each dora tile in the hand gives +1 hand to the hand value, but **doesn't give yaku**. Player cannot win with dora alone.
+Each dora tile in the hand gives +1 han to the hand value, but **doesn't give yaku**. Player cannot win with dora alone.
 
 So the hand with riichi + tanyao has the same cost as riichi + 1 dora: both cost 2 han.
 
