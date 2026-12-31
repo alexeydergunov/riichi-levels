@@ -1,4 +1,4 @@
-# Basics (seats, melds, yakuhai, tanyao, atozuke, temporary furiten)
+# Basics (seats, melds, yakuhai, tanyao, uncertain yaku, temporary furiten)
 
 ## Player seats and game rounds
 
@@ -56,9 +56,9 @@ Melds are fixed. Player is not allowed to discard from the melds, they must alwa
 
 The melds should be placed onto the table in the same order they were called, starting from the corner.
 
-### Kuikae
+### Chi shift (kuikae)
 
-Kuikae is a rule that prohibits certain discards **right after a call** (next turn is fine). It's better to show examples:
+_Chi shift_, or _kuikae_, is a rule that prohibits certain discards **right after a call** (next turn is fine). It's better to show examples:
 
 - a player has two tiles `66m` - they call pon `666m` - they are not allowed to discard `6m` right after (if they have the 4th copy)
 - a player has two tiles `68m` - they call chi `678m` - they are not allowed to discard `7m` right after
@@ -95,14 +95,14 @@ Yakuhai is a valid yaku in an opened hand. And it doesn't matter which sets are 
 
 Examples (for East round, South player):
 
-`123m456pEEEWWWSS` - one yakuhai (East), West is not a seat / round wind, and South is only a pair, not a set
-`123m456p77sEEESSS` - two yakuhai: East and South
-`123m77sEEESSSRRR` - three yakuhai: East, South and Red
-`77sEEESSSRRRGGG` - four yakuhai: East, South, Red and Green
+- `123m456pEEEWWWSS` - one yakuhai (East), West is not a seat / round wind, and South is only a pair, not a set
+- `123m456p77sEEESSS` - two yakuhai: East and South
+- `123m77sEEESSSRRR` - three yakuhai: East, South and Red
+- `77sEEESSSRRRGGG` - four yakuhai: East, South, Red and Green
 
 Any of the sets may be opened or closed.
 
-So the strategy to complete a yakuhai hand is very simple: just call a pon once you have a pair of yakuhai tiles (or get all three in a closed part!) - and you can call chi and pon any number of times to reach tenpai, and then win.
+So the strategy to complete a yakuhai hand is very simple: just call a pon once you have a pair of yakuhai tiles (or get all three in a closed part!) - and you can call chi and pon any number of times to reach ready hand, and then win.
 
 ### Tanyao
 
@@ -116,9 +116,9 @@ Example: `234888m456p33345s` is a winning tanyao hand: all tiles are from 2 to 8
 
 Both tanyao and yakuhai stack with riichi and menzentsumo: more yaku - more points won (scoring is in next levels). Tanyao and yakuhai, obviously, cannot be got in the same hand (still stack by [vacuous truth](https://en.wikipedia.org/wiki/Vacuous_truth), LOL)
 
-## Atozuke and temporary furiten
+## Uncertain yaku (atozuke), temporary furiten
 
-_Atozuke_ is a tenpai without certain yaku: the wait can contain both tiles giving yaku or not.
+A ready hand can have _uncertain yaku_ (such kind of ready hand is also called _atozuke_): the wait can contain both tiles giving yaku or not.
 
 Examples:
 

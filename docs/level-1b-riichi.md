@@ -1,8 +1,8 @@
-# Basics (tenpai, win types, yaku, riichi, furiten)
+# Basics (ready hand, win types, yaku, riichi, furiten)
 
-## Tenpai (ready hand)
+## Ready hand (tenpai)
 
-_Tenpai_, or _ready hand_, is a state of the player's hand (13 tiles), where adding one (the 14-th) tile gives the hand a winning structure. Any tile that completes the ready hand is called a _winning tile_, and the union of all winning tiles (there may be more than one) - a _wait_.
+_Ready hand_, or _tenpai_, is a state of the player's hand (13 tiles), where adding one (the 14-th) tile gives the hand a winning structure. Any tile that completes the ready hand is called a _winning tile_, and the union of all winning tiles (there may be more than one) - a _wait_.
 
 Examples:
 
@@ -50,7 +50,7 @@ If a player who has just drew the tile:
 they may declare riichi:
 
 - say 'riichi'
-- discard a tile (so that the rest 13 tiles in the hand form a ready hand)
+- discard a tile (so that the rest 13 tiles in the hand form a ready hand), rotating it 90 degrees
 - put a 1000-points stick before their discard zone (we'll learn about scoring in the next levels)
 
 After riichi is declared, the player must not replace any tiles in their hand (they must discard tiles they drew).

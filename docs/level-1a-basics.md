@@ -39,6 +39,7 @@ The turn is a sequence of the following actions:
 - _draw_ one (random) tile from the _wall_ (an analogue of a card deck)
 - see if they have a winning hand, if they do, they may declare a win, and the round ends
 - if they don't (or they don't want to declare a win for some reason), _discard_ one tile publicly (they may discard the tile they have just drawn, or any other tile from the hand)
+- after discard, there may be additional actions from opponents, but we'll omit them on this level
 
 Note that both in the beginning and in the end of the turn, player's hand contains 13 tiles (but after a turn's ended, one of the tiles in the hand may have been replaced).
 
