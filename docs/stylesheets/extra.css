@@ -3,17 +3,17 @@
  *
  * The pictures draw only the marks on a transparent body, so the face of the tile is
  * painted here: white with a thin black border and rounded corners, the same in both
- * color schemes. The whole tile, border included, is as tall as the text. All the
- * values are multiples of 1/16 em, whole pixels at the default text size of 16px,
- * so that the border edges are crisp.
+ * color schemes. The whole tile, border included, is one and a half times as tall
+ * as the text; the border stays 1px. All the values are multiples of 1/16 em, whole
+ * pixels at the default text size of 16px, so that the border edges are crisp.
  */
 .md-typeset img.tile {
   box-sizing: border-box;
-  height: 1em; /* 16px */
-  width: 0.75em; /* 12px, the pictures are 300x400 */
+  height: 1.5em; /* 24px */
+  width: 1.125em; /* 18px, the pictures are 300x400 */
   background-color: #ffffff;
   border: 0.0625em solid #000000; /* 1px */
-  border-radius: 0.125em; /* 2px */
-  vertical-align: -0.125em; /* the tile hangs 2px below the baseline */
+  border-radius: 0.1875em; /* 3px */
+  vertical-align: -0.1875em; /* the tile hangs 3px below the baseline */
   margin: 0 0.0625em; /* 1px between the tiles of a hand */
 }

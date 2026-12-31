@@ -34,8 +34,8 @@ in `docs/index.md` where the list should appear; it is filled in by
 
 A tile or a hand is written as an exclamation mark and the tile notation:
 `!1m`, `!Wh`, `!0s` for a red five, `!123m456pEEE` for a hand. `hooks/tiles.py`
-replaces it with one picture per tile, as tall as the text; the size is set in
-`docs/stylesheets/extra.css`. The pictures are the
+replaces it with one picture per tile, one and a half times as tall as the text;
+the size is set in `docs/stylesheets/extra.css`. The pictures are the
 [regular set](https://github.com/FluffyStuff/riichi-mahjong-tiles/tree/master/Regular)
 of [riichi-mahjong-tiles](https://github.com/FluffyStuff/riichi-mahjong-tiles)
 (public domain), kept in `docs/images/tiles/`. Inside code, the mark is left
