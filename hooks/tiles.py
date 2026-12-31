@@ -39,9 +39,9 @@ _FENCE = re.compile(r" *(`{3,}|~{3,})")
 _SUIT_FILE = {"m": "Man", "p": "Pin", "s": "Sou"}
 _HONOR_FILE = {
     "E": "Ton",
-    "S": "Shaa",
-    "W": "Pei",
-    "N": "Nan",
+    "S": "Nan",
+    "W": "Shaa",
+    "N": "Pei",
     "G": "Hatsu",
     "R": "Chun",
     "Wh": "Haku",
