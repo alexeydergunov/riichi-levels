@@ -40,6 +40,8 @@ the size is set in `docs/stylesheets/extra.css`. The pictures are the
 of [riichi-mahjong-tiles](https://github.com/FluffyStuff/riichi-mahjong-tiles)
 (public domain), kept in `docs/images/tiles/`. Inside code, the mark is left
 as written; `!` followed by anything that is not tile notation fails the build.
+The tiles of one mark always stay on the same line; separate marks can be split
+between lines.
 
 ## Previewing locally
 

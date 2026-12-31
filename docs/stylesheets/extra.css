@@ -17,3 +17,9 @@
   vertical-align: -0.1875em; /* the tile hangs 3px below the baseline */
   margin: 0 0.0625em; /* 1px between the tiles of a hand */
 }
+
+/* The tiles written as one mark, such as !555m, stay on the same line; the
+   tiles of separate marks, as in "!5m, !5m, !5m", may be split between lines. */
+.md-typeset span.tiles {
+  white-space: nowrap;
+}

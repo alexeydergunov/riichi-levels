@@ -5,7 +5,9 @@ tile notation: `!1m`, `!Wh`, `!123m456pEEE`, and `!0s` for a red five. When the
 site is built, every mark is replaced with one picture per tile from
 `docs/images/tiles/`. The pictures are Markdown images, so MkDocs makes their
 paths relative to the page and reports a missing picture the same way as for
-a picture written by hand.
+a picture written by hand. The pictures of one mark are wrapped in a span
+that keeps them on the same line: a hand is never split, while separate
+marks, as in `!5m, !5m, !5m`, may end up on different lines.
 
 A mark inside code (in backticks) is left as written. An exclamation mark
 followed by something that is not tile notation is reported as an error, so
@@ -90,7 +92,9 @@ def _pictures(notation: str, path: str, page: Page, number: int) -> str:
             f"which is not tile notation"
         )
         return f"!{notation}"
-    return "".join(_picture(tile, path) for tile in tiles)
+    pictures = "".join(_picture(tile, path) for tile in tiles)
+    # The span keeps the tiles of one mark on the same line (see extra.css).
+    return f'<span class="tiles">{pictures}</span>'
 
 
 def _tiles(notation: str) -> list[str] | None:
