@@ -50,11 +50,15 @@ If a player has two tiles, so they miss one tile to form a sequence, and the pre
 
 A chi remains in the right corner, opened to everyone. It is now a fixed set and cannot be modified. So the player should complete 3 sets and a pair in the closed part of the hand.
 
+### More about melds
+
 Player can call any number of pon and chi in any order. After the 2nd, 3rd, 4th call the closed part of the hand contains 7, 4, 1 tile.
 
 Melds are fixed. Player is not allowed to discard from the melds, they must always discard from the closed part.
 
 The melds should be placed onto the table in the same order they were called, starting from the corner.
+
+The tile taken to a meld is still a part of the discarder's discard, and is still considered for furiten check. That's why the called tile is rotated - to see who was is taken from.
 
 ### Chi shift (kuikae)
 
@@ -63,13 +67,9 @@ _Chi shift_, or _kuikae_, is a rule that prohibits certain discards **right afte
 - a player has two tiles !66m - they call pon !666m - they are not allowed to discard !6m right after (if they have the 4th copy)
 - a player has two tiles !68m - they call chi !678m - they are not allowed to discard !7m right after
 - a player has two tiles !78m - they call chi !678m or !789m - they are not allowed to discard !6m and !9m right after (so chi shift is disallowed)
-- but: a player has five tiles !456789m - they call chi !345m or !456m - they are not allowed to discard !3m and !6m right after, but discarding !9m is allowed (opponents don't know if this !9m was a part of !789m or just was an isolated !9m)
+- but: a player has tiles !456789m - they call chi !345m or !456m - they are not allowed to discard !3m and !6m right after, but discarding !9m is allowed (opponents don't know if this !9m was a part of !789m or just was an isolated !9m)
 
 Such calls usually make no sense since they don't change the hand structure.
-
-### Furiten after calling
-
-The tile taken to a meld is still a part of the discarder's discard. That's why the called tile is rotated - to see who was is taken from.
 
 ### Advantages and disadvantages of calling
 
