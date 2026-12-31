@@ -14,6 +14,7 @@ publishes the result to GitHub Pages.
 | A page           | Create `docs/name.md`, start it with `# Title`, and add the file to `nav:` in `mkdocs.yml`. The title is what the side bar shows, and `nav:` sets the order.      |
 | A section        | In `nav:`, write a title and indent the pages that belong to it (see below).                                                                                      |
 | A picture        | Put the file in `docs/images/` and write `![Alt text](images/file.png)`. The path is relative to the page, so a page inside a folder writes `../images/file.png`. |
+| A tile or a hand | Write `!` and the tile notation: `!1m`, `!Wh`, `!0s` for a red five, `!123m456pEEE` for a hand (see below).        |
 | A link to a page | `[Title](other-page.md)`, also relative to the current page.                                                                                                      |
 
 The side bar shows the pages in the order of `nav:`. A page that is missing
@@ -30,6 +31,15 @@ nav:
 The home page lists every page automatically. Keep the `<!-- contents -->` line
 in `docs/index.md` where the list should appear; it is filled in by
 `hooks/contents.py` when the site is built.
+
+A tile or a hand is written as an exclamation mark and the tile notation:
+`!1m`, `!Wh`, `!0s` for a red five, `!123m456pEEE` for a hand. `hooks/tiles.py`
+replaces it with one picture per tile, as tall as the text; the size is set in
+`docs/stylesheets/extra.css`. The pictures are the
+[regular set](https://github.com/FluffyStuff/riichi-mahjong-tiles/tree/master/Regular)
+of [riichi-mahjong-tiles](https://github.com/FluffyStuff/riichi-mahjong-tiles)
+(public domain), kept in `docs/images/tiles/`. Inside code, the mark is left
+as written; `!` followed by anything that is not tile notation fails the build.
 
 ## Previewing locally
 
@@ -57,4 +67,5 @@ Material for MkDocs is supported until 5 May 2027. Its successor
 [Zensical](https://zensical.org/) builds this project from the same `mkdocs.yml`
 and `docs/` folder (`pip install zensical`, then `zensical build`; add
 `variant: classic` under `theme:` to keep the current look). It does not run the
-hook, so the home page list would need a Zensical replacement first.
+hooks, so the home page list and the tile pictures would need a Zensical
+replacement first.

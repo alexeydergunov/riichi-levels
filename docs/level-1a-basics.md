@@ -8,14 +8,14 @@ In riichi mahjong, there are 136 tiles in total. In other mahjong variants, ther
 
 There are three _suits_, 9 kinds of tiles in each suit:
 
-- man (`1m` ... `9m`)
-- pin (`1p` ... `9p`)
-- sou (`1s` ... `9s`)
+- man (!123456789m)
+- pin (!123456789p)
+- sou (!123456789s)
 
 And 7 kinds of tiles that don't belong to any suit (honor tiles, or just _honors_):
 
-- winds (East, South, West, North, or just `E`, `S`, `W`, `N`)
-- dragons (Green, Red, White, or just `G`, `R`, `Wh`)
+- winds (!ESWN - East, South, West, North, or just E, S, W, N)
+- dragons (!GRWh - Green, Red, White, or just G, R, Wh)
 
 Each tile exists in 4 copies. So the total number of tiles is `(9 * 3 + 7) * 4 = 136`.
 
@@ -24,11 +24,11 @@ Each tile exists in 4 copies. So the total number of tiles is `(9 * 3 + 7) * 4 =
 Tiles can be grouped into _sets_ and _pairs_:
 
 - a _sequence_ is a set of three tiles of the **same** suit with the **consecutive** numbers:
-    - `123m` is a set of tiles `1m`, `2m`, `3m`
-    - `345s` is a set of tiles `3s`, `4s`, `5s`
-    - `912p` is **NOT** a set - numbers cannot be cyclically enclosed
-- a _triplet_ is a set of three **identical** tiles (`444m`, `EEE`, `GGG`, but **NOT** `4m4p4s` or `GRWh`)
-- a _pair_ is two **identical** tiles (`44m`, `EE`, `GG`, but **NOT** `4m4p` or `GR`)
+    - !123m is a set of tiles !1m, !2m, !3m
+    - !345s is a set of tiles !3s, !4s, !5s
+    - !912p is **NOT** a set - numbers cannot be cyclically enclosed
+- a _triplet_ is a set of three **identical** tiles (!444m, !EEE, !GGG, but **NOT** !4m4p4s or !GRWh)
+- a _pair_ is two **identical** tiles (!44m, !EE, !GG, but **NOT** !4m4p or !GR)
 
 ## Game process
 
@@ -51,9 +51,9 @@ A winning hand contains exactly four sets and one pair (`4 * 3 + 2 == 14` tiles)
 
 For example, these are winning hands:
 
-- `123789m444pGGGEE` - sets `123m`, `789m`, `444p`, `GGG` and a pair `EE`
-- `223344m455556p33s` - sets `234m` and `234m`, set `456p`, set `555p` and a pair `33s`
-- `11112222333344s` - sets `111s`, `222s`, `333s`, `123s` and a pair `44s`
+- !123789m444pGGGEE - sets !123m, !789m, !444p, !GGG and a pair !EE
+- !223344m455556p33s - sets !234m and !234m, set !456p, set !555p and a pair !33s
+- !11112222333344s - sets !111s, !222s, !333s, !123s and a pair !44s
 
 Note that tiles may be distributed among sets in a very tricky way!
 

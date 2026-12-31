@@ -64,5 +64,11 @@ markdown_extensions:
       permalink: true
 
 # Fills the contents list on the home page.
+# Replaces tile notation written as !1m with tile pictures.
 hooks:
   - hooks/contents.py
+  - hooks/tiles.py
+
+# Sets the size of the tile pictures.
+extra_css:
+  - stylesheets/extra.css

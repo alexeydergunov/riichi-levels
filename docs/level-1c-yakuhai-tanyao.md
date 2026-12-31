@@ -60,10 +60,10 @@ The melds should be placed onto the table in the same order they were called, st
 
 _Chi shift_, or _kuikae_, is a rule that prohibits certain discards **right after a call** (next turn is fine). It's better to show examples:
 
-- a player has two tiles `66m` - they call pon `666m` - they are not allowed to discard `6m` right after (if they have the 4th copy)
-- a player has two tiles `68m` - they call chi `678m` - they are not allowed to discard `7m` right after
-- a player has two tiles `78m` - they call chi `678m` or `789m` - they are not allowed to discard `6m` and `9m` right after (so chi shift is disallowed)
-- but: a player has five tiles `456789m` - they call chi `345m` or `456m` - they are not allowed to discard `3m` and `6m` right after, but discarding `9m` is allowed (opponents don't know if this `9m` was a part of `789m` or just was an isolated `9m`)
+- a player has two tiles !66m - they call pon !666m - they are not allowed to discard !6m right after (if they have the 4th copy)
+- a player has two tiles !68m - they call chi !678m - they are not allowed to discard !7m right after
+- a player has two tiles !78m - they call chi !678m or !789m - they are not allowed to discard !6m and !9m right after (so chi shift is disallowed)
+- but: a player has five tiles !456789m - they call chi !345m or !456m - they are not allowed to discard !3m and !6m right after, but discarding !9m is allowed (opponents don't know if this !9m was a part of !789m or just was an isolated !9m)
 
 Such calls usually make no sense since they don't change the hand structure.
 
@@ -95,10 +95,10 @@ Yakuhai is a valid yaku in an opened hand. And it doesn't matter which sets are 
 
 Examples (for East round, South player):
 
-- `123m456pEEEWWWSS` - one yakuhai (East), West is not a seat / round wind, and South is only a pair, not a set
-- `123m456p77sEEESSS` - two yakuhai: East and South
-- `123m77sEEESSSRRR` - three yakuhai: East, South and Red
-- `77sEEESSSRRRGGG` - four yakuhai: East, South, Red and Green
+- !123m456pEEEWWWSS - one yakuhai (East), West is not a seat / round wind, and South is only a pair, not a set
+- !123m456p77sEEESSS - two yakuhai: East and South
+- !123m77sEEESSSRRR - three yakuhai: East, South and Red
+- !77sEEESSSRRRGGG - four yakuhai: East, South, Red and Green
 
 Any of the sets may be opened or closed.
 
@@ -112,7 +112,7 @@ If a player's winning hand contains only tiles from 2 to 8 (doesn't contain any 
 
 Tiles from 2 to 8 are called simples, so the English name is all simples.
 
-Example: `234888m456p33345s` is a winning tanyao hand: all tiles are from 2 to 8.
+Example: !234888m456p33345s is a winning tanyao hand: all tiles are from 2 to 8.
 
 Both tanyao and yakuhai stack with riichi and menzentsumo: more yaku - more points won (scoring is in next levels). Tanyao and yakuhai, obviously, cannot be got in the same hand (still stack by [vacuous truth](https://en.wikipedia.org/wiki/Vacuous_truth), LOL)
 
@@ -122,15 +122,15 @@ A ready hand can have _uncertain yaku_ (such kind of ready hand is also called _
 
 Examples:
 
-- `23m555678p33s` + meld `444s` - has wait `14m`, but `1m` doesn't give any yaku, while `4m` gives tanyao
-- `555678p33sRR` + meld `444s` - has wait `R` + `3s`, but `3s` doesn't give any yaku, while `R` gives yakuhai
+- !23m555678p33s + meld !444s - has wait !14m, but !1m doesn't give any yaku, while !4m gives tanyao
+- !555678p33sRR + meld !444s - has wait !R + !3s, but !3s doesn't give any yaku, while !R gives yakuhai
 
-Let's consider the first example (the behaviour in the second example is equivalent). First of all, the player is never allowed to win on `1m`, be it tsumo or ron, because they don't have yaku with `1m`. The winning tile must be `4m`.
+Let's consider the first example (the behaviour in the second example is equivalent). First of all, the player is never allowed to win on !1m, be it tsumo or ron, because they don't have yaku with !1m. The winning tile must be !4m.
 
 There are several cases regarding furiten here:
 
-- if either `1m` or `4m` are in this player's discards (discard furiten), they are not allowed to call ron on `4m` (even if it's `1m` in discard, despite it gives not yaku - **furiten rule doesn't consider yaku, only a winning structure**)
-- if `1m` is discarded by an opponent (or `4m` is discarded and ron was skipped for some reason), the player is not allowed to call ron on `4m` **until they draw a tile**. It's called _temporary furiten_ (the third and the last kind of furiten). After they draw and discard, even if the discarded the drawn tile, temporary furiten is reset and they are again allowed to call ron on `4m`.
+- if either !1m or !4m are in this player's discards (discard furiten), they are not allowed to call ron on !4m (even if it's !1m in discard, despite it gives not yaku - **furiten rule doesn't consider yaku, only a winning structure**)
+- if !1m is discarded by an opponent (or !4m is discarded and ron was skipped for some reason), the player is not allowed to call ron on !4m **until they draw a tile**. It's called _temporary furiten_ (the third and the last kind of furiten). After they draw and discard, even if the discarded the drawn tile, temporary furiten is reset and they are again allowed to call ron on !4m.
 
 Temporary furiten can be united with riichi furiten, with this definition: player is not allowed to call ron, if their winning tile is discarded and ron was skipped, until they have **a legal possibility** to change their hand. So that if the player has not declared riichi, it's temporary furiten and it's reset on a draw, and if they declared riichi, it's riichi furiten, and it stays until the end of the round, as riichi prohibits changing the hand.
 

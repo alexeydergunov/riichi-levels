@@ -37,11 +37,11 @@ Note that this is a simplified table. Real scoring is a bit more complicated and
 
 The last 14 tiles (that are not drawn) form the _dead wall_. One of the tiles in the dead wall is revealed - it becomes the _dora indicator_. The next tile in this suit becomes dora:
 
-- If the indicator is `1m` - the dora is `2m`, and so on: `2m` -> `3m`, ..., `8m` -> `9m`, and it is enclosed: `9m` -> `1m`, the same for two other suits
-- If the indicator is a wind, the sequence is `E` -> `S` -> `W` -> `N` -> `E` (as player seats)
-- If the indicator is a dragon, the sequence is `Wh` -> `G` -> `R` -> `Wh` (English language gives the correct order: `GRWh`, as well as Bulgaria and Hungary country flags)
+- If the indicator is !1m - the dora is !2m, and so on: !2m -> !3m, ..., !8m -> !9m, and it is enclosed: !9m -> !1m, the same for two other suits
+- If the indicator is a wind, the sequence is !E -> !S -> !W -> !N -> !E (as player seats)
+- If the indicator is a dragon, the sequence is !Wh -> !G -> !R -> !Wh (English language gives the correct order: !GRWh, as well as Bulgaria and Hungary country flags)
 
-Additionally, there may be three red fives in the game: one in each suit (they are denoted `0m`, `0p`, `0s` instead of `5m`, `5p`, `5s`). If the game goes with red fives, each red five is also a dora. If the indicator is a four, a red five is a double dora: one because of the indicator, and one because of being red.
+Additionally, there may be three red fives in the game: one in each suit (they are denoted !0m, !0p, !0s instead of !5m, !5p, !5s). If the game goes with red fives, each red five is also a dora. If the indicator is a four, a red five is a double dora: one because of the indicator, and one because of being red.
 
 Each dora tile in the hand gives +1 hand to the hand value, but **doesn't give yaku**. Player cannot win with dora alone.
 

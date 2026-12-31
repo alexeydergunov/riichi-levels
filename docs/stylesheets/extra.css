@@ -1,0 +1,19 @@
+/*
+ * Tiles written as !1m in the pages (see hooks/tiles.py).
+ *
+ * The pictures draw only the marks on a transparent body, so the face of the tile is
+ * painted here: white with a thin black border and rounded corners, the same in both
+ * color schemes. The whole tile, border included, is as tall as the text. All the
+ * values are multiples of 1/16 em, whole pixels at the default text size of 16px,
+ * so that the border edges are crisp.
+ */
+.md-typeset img.tile {
+  box-sizing: border-box;
+  height: 1em; /* 16px */
+  width: 0.75em; /* 12px, the pictures are 300x400 */
+  background-color: #ffffff;
+  border: 0.0625em solid #000000; /* 1px */
+  border-radius: 0.125em; /* 2px */
+  vertical-align: -0.125em; /* the tile hangs 2px below the baseline */
+  margin: 0 0.0625em; /* 1px between the tiles of a hand */
+}

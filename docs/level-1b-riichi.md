@@ -6,12 +6,12 @@ _Ready hand_, or _tenpai_, is a state of the player's hand (13 tiles), where add
 
 Examples:
 
-- `123678m46p67899s` is a ready hand. The wait is `5p`, and `5p` is a winning tile.
-- `123678m56p67899s` is a ready hand. The wait is `47p`, so both `4p` and `7p` are winning tiles.
-- `123678m55p67899s` is a ready hand. The wait is `5p9s`, so both `5p` and `9s` are winning tiles.
-- `123678m23456p99s` is a ready hand. The wait is `147p`, so all of `1p`, `4p` and `7p` are winning tiles.
-- `123678m23444p99s` is a ready hand. The wait is `14p9s`, so all of `1p`, `4p` and `9s` are winning tiles.
-- `123678m3444p678s` is a ready hand. The wait is `235p`, so all of `2p`, `3p` and `5p` are winning tiles.
+- !123678m46p67899s is a ready hand. The wait is !5p, and !5p is a winning tile.
+- !123678m56p67899s is a ready hand. The wait is !47p, so both !4p and !7p are winning tiles.
+- !123678m55p67899s is a ready hand. The wait is !5p9s, so both !5p and !9s are winning tiles.
+- !123678m23456p99s is a ready hand. The wait is !147p, so all of !1p, !4p and !7p are winning tiles.
+- !123678m23444p99s is a ready hand. The wait is !14p9s, so all of !1p, !4p and !9s are winning tiles.
+- !123678m3444p678s is a ready hand. The wait is !235p, so all of !2p, !3p and !5p are winning tiles.
 
 ## Win types
 

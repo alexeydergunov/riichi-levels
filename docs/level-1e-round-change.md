@@ -19,10 +19,10 @@ For a ready hand to be valid at exhaustive draw, at least one of the wait tiles 
 
 For example, these hands are **not** considered ready:
 
-- `2235m` + melds `444m`, `456m`, `345s` (all `4m` are in the player's hand)
-- `RRRR` + any three melds (all `R` are in the player's hand)
-- `R` + meld `RRR` + any three melds (all `R` are in the player's hand)
-- `1111234444m678s` (wait is `14m`, and all copies are in the player's hand)
+- !2235m + melds !444m, !456m, !345s (all !4m are in the player's hand)
+- !RRRR + any three melds (all !R are in the player's hand)
+- !R + meld !RRR + any three melds (all !R are in the player's hand)
+- !1111234444m678s (wait is !14m, and all copies are in the player's hand)
 
 So a player needs are least one waiting tile to be not in their hand. It's fine if it's located in other player's melds, in any discard (even their own), or is a dora indicator tile.
 
