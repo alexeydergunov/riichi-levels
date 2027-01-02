@@ -9,12 +9,14 @@ site_url: https://alexeydergunov.github.io/riichi-levels/
 nav:
   - index.md
   - where-to-play.md
-  - Level 1:
+  - Level 1 - Basics:
     - level-1a-basics.md
     - level-1b-riichi.md
     - level-1c-yakuhai-tanyao.md
     - level-1d-simplified-scoring.md
     - level-1e-round-change.md
+  - Level 2 - Common yaku:
+    - level-2a-flush.md
   - about.md
 
 # Fails the strict build when a page in docs/ is missing from nav.
