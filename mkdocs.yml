@@ -21,6 +21,7 @@ nav:
     - level-2c-pairs-and-triplets.md
     - level-2d-terminals.md
     - level-2e-event-yaku.md
+    - level-2f-pinfu.md
   - about.md
 
 # Fails the strict build when a page in docs/ is missing from nav.
