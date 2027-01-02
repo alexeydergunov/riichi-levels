@@ -133,13 +133,13 @@ Examples:
 - !23m555678p33s + meld !444s - has the wait !14m, but !1m doesn't give any yaku, while !4m gives tanyao
 - !555678p33sRR + meld !444s - has the wait !R + !3s, but !3s doesn't give any yaku, while !R gives yakuhai
 
-Let's consider the first example (the behaviour in the second example is equivalent). First of all, the player is never allowed to win on !1m, be it tsumo or ron, because they don't have yaku with !1m. The winning tile must be !4m.
+Let's consider the first example (the behavior in the second example is equivalent). First of all, the player is never allowed to win on !1m, be it tsumo or ron, because they don't have yaku with !1m. The winning tile must be !4m.
 
 There are several furiten cases here:
 
 - if either !1m or !4m is in this player's discard (discard furiten), they are not allowed to call ron on !4m (even if it's !1m in the discard, although it gives no yaku - **the furiten rule doesn't consider yaku, only the winning structure**)
-- if !1m is discarded by an opponent (or !4m is discarded and ron was skipped for some reason), the player is not allowed to call ron on !4m **until they draw a tile**. It's called _temporary furiten_ (the third and last kind of furiten). After they draw and discard, even if they discard the drawn tile, temporary furiten is reset and they are again allowed to call ron on !4m.
+- if !1m is discarded by an opponent (or !4m is discarded and ron was skipped for some reason), the player is not allowed to call ron on !4m **until they draw a tile**. It's called _temporary furiten_ (the third and last kind of furiten). After they draw and discard, even if they discard the drawn tile, temporary furiten is reset, and they are again allowed to call ron on !4m.
 
-Temporary furiten can be united with riichi furiten in this definition: a player is not allowed to call ron if their winning tile is discarded and ron was skipped, until they have **a legal possibility** to change their hand. So, if the player has not declared riichi, it's temporary furiten and it's reset on a draw; if they have declared riichi, it's riichi furiten, and it stays until the end of the round, as riichi prohibits changing the hand.
+Temporary furiten can be united with riichi furiten in this definition: a player is not allowed to call ron if their winning tile is discarded and ron was skipped, until they have **a legal possibility** to change their hand. So, if the player has not declared riichi, it's temporary furiten, and it's reset on a draw; if they have declared riichi, it's riichi furiten, and it stays until the end of the round, as riichi prohibits changing the hand.
 
 Winning by tsumo is not affected by any of the furiten rules and is always allowed (as long as the player has at least one yaku!)

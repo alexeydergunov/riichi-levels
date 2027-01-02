@@ -36,7 +36,7 @@ A yaku is either:
 - a pattern in the hand (the hand consists of certain kinds of tiles, or contains certain sets)
 - or an event that happened in the game, giving the player the possibility to declare a win.
 
-The first kind is more or less understandable. For example, there are yaku that look like "a hand must contain only tiles `a1,a2,...aN` and must not contain any of the tiles `b1,b2,...bM`", but we'll talk about them later.
+The first kind is more or less understandable. For example, there are yaku that look like 'a hand must contain only tiles `a1,a2,...aN` and must not contain any of the tiles `b1,b2,...bM`', but we'll talk about them later.
 
 The second kind is more obscure. On this level, we will learn the most common yaku of this kind (and not only of this kind, but in the game in general), which gave the game its name - _riichi_.
 
