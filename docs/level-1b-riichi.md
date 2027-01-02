@@ -57,9 +57,11 @@ After riichi is declared, the player must not replace any tiles in their hand (t
 
 The riichi declaration **is** a yaku - now this player is able to declare a win.
 
-### Menzentsumo
+In Mahjong Soul's Jade Room (where the most players play), the rate of winning hands with riichi is 42.92%. Later in this guide, for every yaku we'll publish their rates in Jade Room.
 
-_Menzentsumo_ is also a yaku: it is a tsumo with a closed hand (once again, calls are learned in the next levels, so on this level all hands are closed). That is how players were able to win on the previous level.
+### Menzentsumo (fully concealed hand)
+
+_Menzentsumo_, or _fully concealed hand_, is also a yaku: it is a tsumo with a closed hand (once again, calls are learned in the next levels, so on this level all hands are closed). That is how players were able to win on the previous level.
 
 All yaku stack in this game. So, how do these two work together?
 
@@ -69,6 +71,8 @@ All yaku stack in this game. So, how do these two work together?
 - if a player has not declared riichi, they cannot win by ron, because they have no yaku! If someone discards their winning tile, they must stay silent and not react.
 
 More yaku is better - the _cost_ of the hand depends on how many yaku the hand has. We'll learn about scoring in the next levels.
+
+In Jade Room, the rate of menzentsumo is 22.95%.
 
 ## Furiten
 

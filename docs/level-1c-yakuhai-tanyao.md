@@ -108,7 +108,9 @@ Any of these sets may be open or closed.
 
 So the strategy to complete a yakuhai hand is very simple: just call a pon once you have a pair of yakuhai tiles (or get all three in the closed part!) - and then you can call chi and pon any number of times to reach a ready hand and win.
 
-### Tanyao
+The total yakuhai rate in Jade Room is 39.85% (they have detailed statistics: 8.35% for seat wind, 8.11% for round wind, 7.81%, 7.79% and 7.79% for three kinds of dragons).
+
+### Tanyao (all simples)
 
 Another popular yaku is _tanyao_, or _all simples_.
 
@@ -119,6 +121,8 @@ Tiles from 2 to 8 are called simples, so the English name is all simples.
 Example: !234888m456p33345s is a winning tanyao hand: all tiles are from 2 to 8.
 
 Both tanyao and yakuhai stack with riichi and menzentsumo: more yaku - more points won (scoring is in the next levels). Obviously, you cannot get tanyao and yakuhai in the same hand.
+
+The Jade Room tanyao rate is 21.59%.
 
 ## Uncertain yaku (atozuke), temporary furiten
 

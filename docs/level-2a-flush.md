@@ -15,7 +15,7 @@ Examples:
 - !111234678mWWWRR (3 han in closed hand, 4 han if !WWW is a yakuhai pon)
 - !123456777sGG + meld !NNN (2 han in open hand, 3 han if !NNN is a yakuhai pon)
 
-In Jade Room, 5.37% of hands has honitsu. 
+In Jade Room, 5.37% of hands have honitsu. 
 
 ## Chinitsu
 
@@ -31,4 +31,4 @@ Examples:
 - !11223355567s + meld !678s (5 han in open hand)
 - !22256788m + melds !345m, !777m (6 han total: chinitsu in open hand + tanyao)
 
-In Jade Room, 0.68% of hands has chinitsu.
+In Jade Room, 0.68% of hands have chinitsu.
