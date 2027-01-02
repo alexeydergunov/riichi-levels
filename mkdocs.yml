@@ -17,6 +17,7 @@ nav:
     - level-1e-round-change.md
   - Level 2 - Common yaku:
     - level-2a-flush.md
+    - level-2b-sequences.md
   - about.md
 
 # Fails the strict build when a page in docs/ is missing from nav.
