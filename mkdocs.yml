@@ -19,6 +19,7 @@ nav:
     - level-2a-flush.md
     - level-2b-sequences.md
     - level-2c-pairs-and-triplets.md
+    - level-2d-terminals.md
   - about.md
 
 # Fails the strict build when a page in docs/ is missing from nav.
