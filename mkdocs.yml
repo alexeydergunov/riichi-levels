@@ -18,6 +18,7 @@ nav:
   - Level 2 - Common yaku:
     - level-2a-flush.md
     - level-2b-sequences.md
+    - level-3c-pairs-and-triplets.md
   - about.md
 
 # Fails the strict build when a page in docs/ is missing from nav.
