@@ -57,7 +57,7 @@ After riichi is declared, the player must not replace any tiles in their hand (t
 
 The riichi declaration **is** a yaku - now this player is able to declare a win.
 
-In Mahjong Soul's Jade Room (where the most players play), the rate of winning hands with riichi is 42.92%. Later in this guide, for every yaku we'll publish their rates in Jade Room.
+In Mahjong Soul's Jade Room (where most players play), the rate of winning hands with riichi is 42.92%. Later in this guide, for every yaku we'll publish its rate in Jade Room.
 
 ### Menzentsumo (fully concealed hand)
 

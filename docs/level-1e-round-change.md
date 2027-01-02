@@ -2,7 +2,7 @@
 
 ## Exhaustive draw
 
-Sometimes it happens that nobody has won in a round. Such a situation is called _exhaustive draw_.
+Sometimes it happens that nobody has won in a round. Such a situation is called an _exhaustive draw_.
 
 After an exhaustive draw, players make payments depending on whether they have a ready hand or not:
 

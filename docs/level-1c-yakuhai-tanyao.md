@@ -29,7 +29,7 @@ Players can make calls to form melds (open sets).
 If a player has two identical tiles, and any opponent discards the third copy, the player can call _pon_:
 
 - they show these two tiles
-- takes the third copy and places all three tiles in the right corner
+- they take the third copy and place all three tiles in the right corner
 - they rotate the left of the three tiles if the discarder is the left player, the middle - if the discarder is the player across, and the right - if the discarder is the right player
 - now the hand contains 14 tiles - a pon (3 tiles) and the rest of the hand (11 tiles)
 - after the turn ends, the hand must contain 13 tiles, so the player discards one tile from the hand
@@ -40,10 +40,10 @@ The next turn goes to the right player. So the turn order can be changed by a po
 
 ### Chi
 
-If a player has two tiles that miss one more tile to form a sequence, and the previous player (the left player) discards this tile, the player can call _chi_:
+If a player has two tiles that need one more tile to form a sequence, and the previous player (the left player) discards this tile, the player can call _chi_:
 
 - they show these two tiles
-- takes the third tile and places all three tiles in the right corner
+- they take the third tile and place all three tiles in the right corner
 - they rotate the discarded tile and place it to the left of their own two tiles (because the discarder is the left player)
 - now the hand contains 14 tiles - a chi (3 tiles) and the rest of the hand (11 tiles)
 - after the turn ends, the hand must contain 13 tiles, so the player discards one tile from the hand
@@ -52,7 +52,7 @@ A chi remains in the right corner, open to everyone. It is now a fixed set and c
 
 ### More about melds
 
-A player can call any number of pon and chi in any order. After the 2nd, 3rd and 4th call the closed part of the hand contains 7, 4 and 1 tile.
+A player can call any number of pon and chi in any order. After the 2nd, 3rd and 4th call, the closed part of the hand contains 7, 4 and 1 tile.
 
 Melds are fixed. A player is not allowed to discard from the melds: they must always discard from the closed part.
 
@@ -82,7 +82,7 @@ There are two disadvantages, though:
 
 On the previous level we learned two yaku: riichi and menzentsumo. Neither of them is valid in an open hand:
 
-- riichi by definition assumes that the player's hand is closed, so a riichi declaration is impossible with the open hand
+- riichi by definition assumes that the player's hand is closed, so a riichi declaration is impossible with an open hand
 - menzentsumo is literally 'a tsumo with a closed hand', so winning by tsumo with an open hand doesn't give the yaku menzentsumo - a player must find another yaku
 
 On this level, we'll learn two more yaku: yakuhai and tanyao, which are valid in an open hand.
